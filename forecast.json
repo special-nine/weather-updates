@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-02T02:23:14.856187Z",
+  "generated_utc": "2026-12-02T04:55:08.073893Z",
   "time_zone": "Europe/Moscow",
   "probability_calibrated": false,
   "cities": {
@@ -206,12 +206,12 @@
           "local_city_truth": false
         },
         "rain_12h": {
-          "period_start_utc": "2026-11-29T18:00:00Z",
-          "period_end_utc": "2026-11-30T06:00:00Z",
-          "forecast_issued_utc": "2026-11-29T13:37:01.265483Z",
-          "verified_utc": "2026-11-30T20:28:32.519049Z",
-          "forecast_archive_id": "podolsk_20261129T133701265483Z_fc6fe5bc.json",
-          "observation_archive_id": "20261130T060000Z_281b3ec46b01.json",
+          "period_start_utc": "2026-11-30T18:00:00Z",
+          "period_end_utc": "2026-12-01T06:00:00Z",
+          "forecast_issued_utc": "2026-11-30T12:43:47.406215Z",
+          "verified_utc": "2026-12-02T04:54:35.641852Z",
+          "forecast_archive_id": "podolsk_20261130T124347406215Z_cc2a7ccf.json",
+          "observation_archive_id": "20261201T060000Z_294fec3b3018.json",
           "station": {
             "id": "27613",
             "name": "Домодедово, аэропорт (SYNOP)",
@@ -220,7 +220,7 @@
             "distance_km": 22.42,
             "provider": "RP5 (Raspisaniye Pogodi Ltd.), station SYNOP reports"
           },
-          "observed_mm": 0.1,
+          "observed_mm": 0.0,
           "predicted_mm_equal_mean": 0.0,
           "hours_compared": 12,
           "local_city_truth": false
@@ -229,10 +229,18 @@
       "history": {
         "temperature_independent_hours": 1011,
         "temperature_independent_days": 44,
-        "rain_12h_periods": 40,
+        "rain_12h_periods": 41,
         "rain_12h_wet_periods": 18,
-        "rain_12h_mae_mm": 0.416,
+        "rain_12h_mae_mm": 0.405,
         "recent_rain_12h": [
+          {
+            "period_start_utc": "2026-11-30T18:00:00Z",
+            "period_end_utc": "2026-12-01T06:00:00Z",
+            "forecast_issued_utc": "2026-11-30T12:43:47.406215Z",
+            "station_id": "27613",
+            "observed_mm": 0.0,
+            "predicted_mm": 0.0
+          },
           {
             "period_start_utc": "2026-11-29T18:00:00Z",
             "period_end_utc": "2026-11-30T06:00:00Z",
@@ -280,14 +288,6 @@
             "station_id": "27613",
             "observed_mm": 8.0,
             "predicted_mm": 5.52
-          },
-          {
-            "period_start_utc": "2026-11-22T18:00:00Z",
-            "period_end_utc": "2026-11-23T06:00:00Z",
-            "forecast_issued_utc": "2026-11-22T14:32:40.676031Z",
-            "station_id": "27613",
-            "observed_mm": 0.6,
-            "predicted_mm": 0.48
           }
         ]
       },
@@ -333,14 +333,14 @@
             "candidate_false_alarms": 0
           },
           "prospective": {
-            "periods": 3,
+            "periods": 4,
             "wet_periods": 1,
-            "raw_mae_mm": 0.167,
-            "raw_bias_mm": -0.14,
+            "raw_mae_mm": 0.125,
+            "raw_bias_mm": -0.105,
             "raw_misses": 0,
             "raw_false_alarms": 0,
-            "candidate_mae_mm": 0.188,
-            "candidate_bias_mm": -0.178,
+            "candidate_mae_mm": 0.141,
+            "candidate_bias_mm": -0.134,
             "candidate_misses": 0,
             "candidate_false_alarms": 0
           },
@@ -619,12 +619,12 @@
           "local_city_truth": false
         },
         "rain_12h": {
-          "period_start_utc": "2026-11-30T18:00:00Z",
-          "period_end_utc": "2026-12-01T06:00:00Z",
-          "forecast_issued_utc": "2026-11-30T12:45:02.372499Z",
-          "verified_utc": "2026-12-01T15:17:45.174738Z",
-          "forecast_archive_id": "chekhov_20261130T124502372499Z_c5836151.json",
-          "observation_archive_id": "20261201T060000Z_294fec3b3018.json",
+          "period_start_utc": "2026-12-01T06:00:00Z",
+          "period_end_utc": "2026-12-01T18:00:00Z",
+          "forecast_issued_utc": "2026-11-30T19:08:44.710834Z",
+          "verified_utc": "2026-12-02T04:54:35.641852Z",
+          "forecast_archive_id": "chekhov_20261130T190844710834Z_88dfd3c5.json",
+          "observation_archive_id": "20261201T180000Z_2298dc51d2a2.json",
           "station": {
             "id": "27618",
             "name": "Серпухов, М-II (SYNOP)",
@@ -642,10 +642,18 @@
       "history": {
         "temperature_independent_hours": 1011,
         "temperature_independent_days": 44,
-        "rain_12h_periods": 45,
+        "rain_12h_periods": 46,
         "rain_12h_wet_periods": 13,
-        "rain_12h_mae_mm": 0.273,
+        "rain_12h_mae_mm": 0.267,
         "recent_rain_12h": [
+          {
+            "period_start_utc": "2026-12-01T06:00:00Z",
+            "period_end_utc": "2026-12-01T18:00:00Z",
+            "forecast_issued_utc": "2026-11-30T19:08:44.710834Z",
+            "station_id": "27618",
+            "observed_mm": 0.0,
+            "predicted_mm": 0.0
+          },
           {
             "period_start_utc": "2026-11-30T18:00:00Z",
             "period_end_utc": "2026-12-01T06:00:00Z",
@@ -693,14 +701,6 @@
             "station_id": "27618",
             "observed_mm": 0.0,
             "predicted_mm": 0.34
-          },
-          {
-            "period_start_utc": "2026-11-24T18:00:00Z",
-            "period_end_utc": "2026-11-25T06:00:00Z",
-            "forecast_issued_utc": "2026-11-24T17:41:41.168335Z",
-            "station_id": "27618",
-            "observed_mm": 9.0,
-            "predicted_mm": 10.02
           }
         ]
       },
@@ -746,14 +746,14 @@
             "candidate_false_alarms": 0
           },
           "prospective": {
-            "periods": 5,
+            "periods": 6,
             "wet_periods": 0,
-            "raw_mae_mm": 0.14,
-            "raw_bias_mm": 0.14,
+            "raw_mae_mm": 0.117,
+            "raw_bias_mm": 0.117,
             "raw_misses": 0,
             "raw_false_alarms": 1,
-            "candidate_mae_mm": 0.087,
-            "candidate_bias_mm": 0.087,
+            "candidate_mae_mm": 0.072,
+            "candidate_bias_mm": 0.072,
             "candidate_misses": 0,
             "candidate_false_alarms": 1
           },
