@@ -1,183 +1,187 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-07T23:53:58.589360Z",
+  "generated_utc": "2026-12-10T14:28:29.062909Z",
   "time_zone": "Europe/Moscow",
   "probability_calibrated": false,
+  "missing_utc_run_dates": [
+    "2026-12-07",
+    "2026-12-09"
+  ],
   "cities": {
     "podolsk": {
       "name": "Подольск",
       "forecast": {
-        "issued_utc": "2026-12-06T15:38:01.089105Z",
-        "archive_id": "podolsk_20261206T153801089105Z_3cc815ea.json",
+        "issued_utc": "2026-12-10T14:28:00.455846Z",
+        "archive_id": "podolsk_20261210T142800455846Z_532bd6cc.json",
         "source": "Open-Meteo model forecasts, archived by Weather Ensemble",
         "model_count": 5,
         "rain_probability_calibrated": false,
         "hours": [
           {
-            "end_utc": "2026-12-06T16:00:00Z",
-            "temperature_c": -5.16,
-            "wind_ms": 5.31,
+            "end_utc": "2026-12-10T15:00:00Z",
+            "temperature_c": -6.86,
+            "wind_ms": 1.47,
             "precipitation_mm_median": 0.0,
             "rain_model_votes": 0
           },
           {
-            "end_utc": "2026-12-06T17:00:00Z",
-            "temperature_c": -4.96,
-            "wind_ms": 5.34,
+            "end_utc": "2026-12-10T16:00:00Z",
+            "temperature_c": -7.02,
+            "wind_ms": 1.5,
             "precipitation_mm_median": 0.0,
             "rain_model_votes": 0
           },
           {
-            "end_utc": "2026-12-06T18:00:00Z",
-            "temperature_c": -4.76,
-            "wind_ms": 5.21,
+            "end_utc": "2026-12-10T17:00:00Z",
+            "temperature_c": -7.2,
+            "wind_ms": 1.59,
             "precipitation_mm_median": 0.0,
             "rain_model_votes": 0
           },
           {
-            "end_utc": "2026-12-06T19:00:00Z",
-            "temperature_c": -4.46,
-            "wind_ms": 5.11,
+            "end_utc": "2026-12-10T18:00:00Z",
+            "temperature_c": -7.44,
+            "wind_ms": 1.83,
             "precipitation_mm_median": 0.0,
             "rain_model_votes": 0
           },
           {
-            "end_utc": "2026-12-06T20:00:00Z",
-            "temperature_c": -4.24,
-            "wind_ms": 5.04,
+            "end_utc": "2026-12-10T19:00:00Z",
+            "temperature_c": -7.84,
+            "wind_ms": 2.06,
             "precipitation_mm_median": 0.0,
             "rain_model_votes": 0
           },
           {
-            "end_utc": "2026-12-06T21:00:00Z",
-            "temperature_c": -4.16,
-            "wind_ms": 4.99,
+            "end_utc": "2026-12-10T20:00:00Z",
+            "temperature_c": -7.94,
+            "wind_ms": 2.01,
             "precipitation_mm_median": 0.0,
             "rain_model_votes": 0
           },
           {
-            "end_utc": "2026-12-06T22:00:00Z",
-            "temperature_c": -3.88,
-            "wind_ms": 4.96,
+            "end_utc": "2026-12-10T21:00:00Z",
+            "temperature_c": -8.12,
+            "wind_ms": 1.82,
             "precipitation_mm_median": 0.0,
             "rain_model_votes": 0
           },
           {
-            "end_utc": "2026-12-06T23:00:00Z",
-            "temperature_c": -3.66,
-            "wind_ms": 4.91,
-            "precipitation_mm_median": 0.1,
-            "rain_model_votes": 0
-          },
-          {
-            "end_utc": "2026-12-07T00:00:00Z",
-            "temperature_c": -3.4,
-            "wind_ms": 4.84,
-            "precipitation_mm_median": 0.3,
-            "rain_model_votes": 5
-          },
-          {
-            "end_utc": "2026-12-07T01:00:00Z",
-            "temperature_c": -3.08,
-            "wind_ms": 4.75,
-            "precipitation_mm_median": 0.5,
-            "rain_model_votes": 5
-          },
-          {
-            "end_utc": "2026-12-07T02:00:00Z",
-            "temperature_c": -2.7,
-            "wind_ms": 4.53,
-            "precipitation_mm_median": 0.2,
-            "rain_model_votes": 5
-          },
-          {
-            "end_utc": "2026-12-07T03:00:00Z",
-            "temperature_c": -2.26,
-            "wind_ms": 4.25,
-            "precipitation_mm_median": 0.0,
-            "rain_model_votes": 1
-          },
-          {
-            "end_utc": "2026-12-07T04:00:00Z",
-            "temperature_c": -1.72,
-            "wind_ms": 3.98,
+            "end_utc": "2026-12-10T22:00:00Z",
+            "temperature_c": -8.46,
+            "wind_ms": 1.7,
             "precipitation_mm_median": 0.0,
             "rain_model_votes": 0
           },
           {
-            "end_utc": "2026-12-07T05:00:00Z",
-            "temperature_c": -1.22,
-            "wind_ms": 3.47,
+            "end_utc": "2026-12-10T23:00:00Z",
+            "temperature_c": -8.82,
+            "wind_ms": 1.56,
             "precipitation_mm_median": 0.0,
             "rain_model_votes": 0
           },
           {
-            "end_utc": "2026-12-07T06:00:00Z",
-            "temperature_c": -0.94,
-            "wind_ms": 3.43,
+            "end_utc": "2026-12-11T00:00:00Z",
+            "temperature_c": -9.18,
+            "wind_ms": 1.72,
             "precipitation_mm_median": 0.0,
             "rain_model_votes": 0
           },
           {
-            "end_utc": "2026-12-07T07:00:00Z",
-            "temperature_c": -1.0,
-            "wind_ms": 3.49,
+            "end_utc": "2026-12-11T01:00:00Z",
+            "temperature_c": -9.64,
+            "wind_ms": 1.73,
             "precipitation_mm_median": 0.0,
             "rain_model_votes": 0
           },
           {
-            "end_utc": "2026-12-07T08:00:00Z",
-            "temperature_c": -0.94,
-            "wind_ms": 3.56,
+            "end_utc": "2026-12-11T02:00:00Z",
+            "temperature_c": -10.04,
+            "wind_ms": 1.74,
             "precipitation_mm_median": 0.0,
             "rain_model_votes": 0
           },
           {
-            "end_utc": "2026-12-07T09:00:00Z",
-            "temperature_c": -0.74,
-            "wind_ms": 3.87,
+            "end_utc": "2026-12-11T03:00:00Z",
+            "temperature_c": -10.44,
+            "wind_ms": 1.81,
             "precipitation_mm_median": 0.0,
             "rain_model_votes": 0
           },
           {
-            "end_utc": "2026-12-07T10:00:00Z",
-            "temperature_c": -0.62,
-            "wind_ms": 3.76,
+            "end_utc": "2026-12-11T04:00:00Z",
+            "temperature_c": -10.88,
+            "wind_ms": 1.76,
             "precipitation_mm_median": 0.0,
             "rain_model_votes": 0
           },
           {
-            "end_utc": "2026-12-07T11:00:00Z",
-            "temperature_c": -0.64,
-            "wind_ms": 3.58,
+            "end_utc": "2026-12-11T05:00:00Z",
+            "temperature_c": -11.26,
+            "wind_ms": 2.02,
             "precipitation_mm_median": 0.0,
             "rain_model_votes": 0
           },
           {
-            "end_utc": "2026-12-07T12:00:00Z",
-            "temperature_c": -0.78,
-            "wind_ms": 3.51,
+            "end_utc": "2026-12-11T06:00:00Z",
+            "temperature_c": -11.42,
+            "wind_ms": 2.43,
             "precipitation_mm_median": 0.0,
             "rain_model_votes": 0
           },
           {
-            "end_utc": "2026-12-07T13:00:00Z",
-            "temperature_c": -1.02,
-            "wind_ms": 3.32,
+            "end_utc": "2026-12-11T07:00:00Z",
+            "temperature_c": -11.14,
+            "wind_ms": 2.86,
             "precipitation_mm_median": 0.0,
             "rain_model_votes": 0
           },
           {
-            "end_utc": "2026-12-07T14:00:00Z",
-            "temperature_c": -1.26,
+            "end_utc": "2026-12-11T08:00:00Z",
+            "temperature_c": -10.78,
+            "wind_ms": 2.94,
+            "precipitation_mm_median": 0.0,
+            "rain_model_votes": 0
+          },
+          {
+            "end_utc": "2026-12-11T09:00:00Z",
+            "temperature_c": -10.34,
+            "wind_ms": 2.92,
+            "precipitation_mm_median": 0.0,
+            "rain_model_votes": 0
+          },
+          {
+            "end_utc": "2026-12-11T10:00:00Z",
+            "temperature_c": -9.94,
+            "wind_ms": 2.83,
+            "precipitation_mm_median": 0.0,
+            "rain_model_votes": 0
+          },
+          {
+            "end_utc": "2026-12-11T11:00:00Z",
+            "temperature_c": -9.72,
+            "wind_ms": 2.94,
+            "precipitation_mm_median": 0.0,
+            "rain_model_votes": 0
+          },
+          {
+            "end_utc": "2026-12-11T12:00:00Z",
+            "temperature_c": -9.8,
             "wind_ms": 3.04,
             "precipitation_mm_median": 0.0,
             "rain_model_votes": 0
           },
           {
-            "end_utc": "2026-12-07T15:00:00Z",
-            "temperature_c": -1.42,
-            "wind_ms": 2.93,
+            "end_utc": "2026-12-11T13:00:00Z",
+            "temperature_c": -10.36,
+            "wind_ms": 2.87,
+            "precipitation_mm_median": 0.0,
+            "rain_model_votes": 0
+          },
+          {
+            "end_utc": "2026-12-11T14:00:00Z",
+            "temperature_c": -10.6,
+            "wind_ms": 3.04,
             "precipitation_mm_median": 0.0,
             "rain_model_votes": 0
           }
@@ -185,9 +189,9 @@
       },
       "verification": {
         "hourly": {
-          "forecast_issued_utc": "2026-12-03T07:13:46.879164Z",
-          "verified_utc": "2026-12-06T15:37:56.153618Z",
-          "archive_id": "podolsk_20261203T071346879164Z_e181331f.json",
+          "forecast_issued_utc": "2026-12-05T15:35:40.762309Z",
+          "verified_utc": "2026-12-10T14:27:56.248751Z",
+          "archive_id": "podolsk_20261205T153540762309Z_709f2d0f.json",
           "temperature_station": {
             "id": "UUDD0",
             "name": "Moscow / Lyamtsino",
@@ -200,18 +204,18 @@
             "interval_minutes": 10
           },
           "hours_compared": 24,
-          "temperature_mae_c": 0.4125,
-          "wind_mae_ms": 0.94658,
-          "rain_mae_mm_per_hour": 0.16375,
+          "temperature_mae_c": 1.855,
+          "wind_mae_ms": 1.089,
+          "rain_mae_mm_per_hour": 0.0,
           "local_city_truth": false
         },
         "rain_12h": {
-          "period_start_utc": "2026-12-06T18:00:00Z",
-          "period_end_utc": "2026-12-07T06:00:00Z",
-          "forecast_issued_utc": "2026-12-06T15:38:01.089105Z",
-          "verified_utc": "2026-12-07T20:58:06.450764Z",
-          "forecast_archive_id": "podolsk_20261206T153801089105Z_3cc815ea.json",
-          "observation_archive_id": "20261207T060000Z_f9ede4d8b8fc.json",
+          "period_start_utc": "2026-12-09T06:00:00Z",
+          "period_end_utc": "2026-12-09T18:00:00Z",
+          "forecast_issued_utc": "2026-12-08T18:20:23.574718Z",
+          "verified_utc": "2026-12-10T14:26:35.208431Z",
+          "forecast_archive_id": "podolsk_20261208T182023574718Z_c4a1344e.json",
+          "observation_archive_id": "20261209T180000Z_43387116366a.json",
           "station": {
             "id": "27613",
             "name": "Домодедово, аэропорт (SYNOP)",
@@ -221,18 +225,26 @@
             "provider": "RP5 (Raspisaniye Pogodi Ltd.), station SYNOP reports"
           },
           "observed_mm": 2.0,
-          "predicted_mm_equal_mean": 1.36,
+          "predicted_mm_equal_mean": 1.66,
           "hours_compared": 12,
           "local_city_truth": false
         }
       },
       "history": {
-        "temperature_independent_hours": 1095,
-        "temperature_independent_days": 48,
-        "rain_12h_periods": 48,
-        "rain_12h_wet_periods": 23,
-        "rain_12h_mae_mm": 0.396,
+        "temperature_independent_hours": 1167,
+        "temperature_independent_days": 51,
+        "rain_12h_periods": 49,
+        "rain_12h_wet_periods": 24,
+        "rain_12h_mae_mm": 0.395,
         "recent_rain_12h": [
+          {
+            "period_start_utc": "2026-12-09T06:00:00Z",
+            "period_end_utc": "2026-12-09T18:00:00Z",
+            "forecast_issued_utc": "2026-12-08T18:20:23.574718Z",
+            "station_id": "27613",
+            "observed_mm": 2.0,
+            "predicted_mm": 1.66
+          },
           {
             "period_start_utc": "2026-12-06T18:00:00Z",
             "period_end_utc": "2026-12-07T06:00:00Z",
@@ -280,14 +292,6 @@
             "station_id": "27613",
             "observed_mm": 0.6,
             "predicted_mm": 0.52
-          },
-          {
-            "period_start_utc": "2026-12-01T06:00:00Z",
-            "period_end_utc": "2026-12-01T18:00:00Z",
-            "forecast_issued_utc": "2026-11-30T19:08:05.571746Z",
-            "station_id": "27613",
-            "observed_mm": 0.0,
-            "predicted_mm": 0.0
           }
         ]
       },
@@ -300,22 +304,22 @@
         "training_end_utc_exclusive": "2026-11-08T00:00:00Z",
         "train_hours": 479,
         "train_days": 21,
-        "holdout_hours": 616,
-        "holdout_days": 27,
+        "holdout_hours": 688,
+        "holdout_days": 30,
         "experimental": true,
         "local_city_truth": false,
         "enabled": true,
         "delta_c": 0.448,
-        "holdout_raw_mae_c": 0.934,
-        "holdout_adjusted_mae_c": 0.789,
-        "holdout_relative_gain": 0.1561,
+        "holdout_raw_mae_c": 0.985,
+        "holdout_adjusted_mae_c": 0.825,
+        "holdout_relative_gain": 0.1626,
         "status": "experimental_station_adjustment"
       },
       "rain_trial": {
         "periods": {
           "method_id": "station_12h_mean_median_scale_v1",
           "station_id": "27613",
-          "forecast_issued_utc": "2026-12-06T15:38:01.089105Z",
+          "forecast_issued_utc": "2026-12-10T14:28:00.455846Z",
           "training_cutoff_utc": "2026-11-08T00:00:00Z",
           "train_periods": 20,
           "train_wet_periods": 5,
@@ -348,13 +352,13 @@
           "enabled": false,
           "windows": [
             {
-              "raw_mm": 1.36,
-              "model_min_mm": 1.0,
-              "model_max_mm": 1.8,
-              "wet_model_count": 5,
-              "period_start_utc": "2026-12-06T18:00:00Z",
-              "period_end_utc": "2026-12-07T06:00:00Z",
-              "candidate_mm": 1.225624
+              "raw_mm": 0.0,
+              "model_min_mm": 0.0,
+              "model_max_mm": 0.0,
+              "wet_model_count": 0,
+              "period_start_utc": "2026-12-10T18:00:00Z",
+              "period_end_utc": "2026-12-11T06:00:00Z",
+              "candidate_mm": 0.0
             }
           ]
         },
@@ -367,19 +371,19 @@
           "training_wet_hours": 14,
           "forecast": null,
           "comparison": {
-            "hours": 566,
-            "days": 26,
+            "hours": 589,
+            "days": 27,
             "wet_hours": 76,
             "wet_days": 15,
             "baseline": {
-              "mae_mm": 0.08837,
+              "mae_mm": 0.08492,
               "wet_mae_mm": 0.48526,
               "hits": 61,
               "misses": 15,
               "false_alarms": 31
             },
             "candidate": {
-              "mae_mm": 0.09031,
+              "mae_mm": 0.08678,
               "wet_mae_mm": 0.47803,
               "hits": 58,
               "misses": 18,
@@ -394,7 +398,7 @@
             }
           },
           "short_warning": {
-            "hours": 293,
+            "hours": 304,
             "wet": 32,
             "normal": {
               "misses": 1,
@@ -412,185 +416,185 @@
         "id": "27614",
         "distance_km": 22.85,
         "other_station_id": "27613",
-        "periods": 78,
-        "agreements": 63,
-        "last_end_utc": "2026-12-07T18:00:00Z"
+        "periods": 80,
+        "agreements": 64,
+        "last_end_utc": "2026-12-09T18:00:00Z"
       }
     },
     "chekhov": {
       "name": "Чехов",
       "forecast": {
-        "issued_utc": "2026-12-06T15:38:04.788529Z",
-        "archive_id": "chekhov_20261206T153804788529Z_1c3d4f2a.json",
+        "issued_utc": "2026-12-10T14:28:02.814428Z",
+        "archive_id": "chekhov_20261210T142802814428Z_348c8454.json",
         "source": "Open-Meteo model forecasts, archived by Weather Ensemble",
         "model_count": 5,
         "rain_probability_calibrated": false,
         "hours": [
           {
-            "end_utc": "2026-12-06T16:00:00Z",
-            "temperature_c": -6.12,
-            "wind_ms": 4.78,
+            "end_utc": "2026-12-10T15:00:00Z",
+            "temperature_c": -6.76,
+            "wind_ms": 1.49,
             "precipitation_mm_median": 0.0,
             "rain_model_votes": 0
           },
           {
-            "end_utc": "2026-12-06T17:00:00Z",
-            "temperature_c": -5.92,
-            "wind_ms": 4.69,
+            "end_utc": "2026-12-10T16:00:00Z",
+            "temperature_c": -7.04,
+            "wind_ms": 1.56,
             "precipitation_mm_median": 0.0,
             "rain_model_votes": 0
           },
           {
-            "end_utc": "2026-12-06T18:00:00Z",
-            "temperature_c": -5.74,
-            "wind_ms": 4.7,
+            "end_utc": "2026-12-10T17:00:00Z",
+            "temperature_c": -7.4,
+            "wind_ms": 1.63,
             "precipitation_mm_median": 0.0,
             "rain_model_votes": 0
           },
           {
-            "end_utc": "2026-12-06T19:00:00Z",
-            "temperature_c": -5.5,
-            "wind_ms": 4.63,
+            "end_utc": "2026-12-10T18:00:00Z",
+            "temperature_c": -7.72,
+            "wind_ms": 1.83,
             "precipitation_mm_median": 0.0,
             "rain_model_votes": 0
           },
           {
-            "end_utc": "2026-12-06T20:00:00Z",
-            "temperature_c": -5.24,
-            "wind_ms": 4.62,
+            "end_utc": "2026-12-10T19:00:00Z",
+            "temperature_c": -7.94,
+            "wind_ms": 1.87,
             "precipitation_mm_median": 0.0,
             "rain_model_votes": 0
           },
           {
-            "end_utc": "2026-12-06T21:00:00Z",
-            "temperature_c": -5.06,
-            "wind_ms": 4.69,
+            "end_utc": "2026-12-10T20:00:00Z",
+            "temperature_c": -8.28,
+            "wind_ms": 1.92,
             "precipitation_mm_median": 0.0,
             "rain_model_votes": 0
           },
           {
-            "end_utc": "2026-12-06T22:00:00Z",
-            "temperature_c": -4.92,
-            "wind_ms": 4.7,
+            "end_utc": "2026-12-10T21:00:00Z",
+            "temperature_c": -8.56,
+            "wind_ms": 1.78,
             "precipitation_mm_median": 0.0,
             "rain_model_votes": 0
           },
           {
-            "end_utc": "2026-12-06T23:00:00Z",
-            "temperature_c": -4.62,
-            "wind_ms": 4.65,
-            "precipitation_mm_median": 0.1,
-            "rain_model_votes": 0
-          },
-          {
-            "end_utc": "2026-12-07T00:00:00Z",
-            "temperature_c": -4.22,
-            "wind_ms": 4.58,
-            "precipitation_mm_median": 0.2,
-            "rain_model_votes": 3
-          },
-          {
-            "end_utc": "2026-12-07T01:00:00Z",
-            "temperature_c": -3.9,
-            "wind_ms": 4.51,
-            "precipitation_mm_median": 0.5,
-            "rain_model_votes": 5
-          },
-          {
-            "end_utc": "2026-12-07T02:00:00Z",
-            "temperature_c": -3.64,
-            "wind_ms": 4.33,
-            "precipitation_mm_median": 0.4,
-            "rain_model_votes": 5
-          },
-          {
-            "end_utc": "2026-12-07T03:00:00Z",
-            "temperature_c": -3.24,
-            "wind_ms": 4.01,
-            "precipitation_mm_median": 0.1,
-            "rain_model_votes": 2
-          },
-          {
-            "end_utc": "2026-12-07T04:00:00Z",
-            "temperature_c": -2.88,
-            "wind_ms": 3.74,
+            "end_utc": "2026-12-10T22:00:00Z",
+            "temperature_c": -8.86,
+            "wind_ms": 1.55,
             "precipitation_mm_median": 0.0,
             "rain_model_votes": 0
           },
           {
-            "end_utc": "2026-12-07T05:00:00Z",
-            "temperature_c": -2.24,
-            "wind_ms": 3.29,
+            "end_utc": "2026-12-10T23:00:00Z",
+            "temperature_c": -9.12,
+            "wind_ms": 1.49,
             "precipitation_mm_median": 0.0,
             "rain_model_votes": 0
           },
           {
-            "end_utc": "2026-12-07T06:00:00Z",
-            "temperature_c": -1.8,
-            "wind_ms": 2.98,
+            "end_utc": "2026-12-11T00:00:00Z",
+            "temperature_c": -9.38,
+            "wind_ms": 1.59,
             "precipitation_mm_median": 0.0,
             "rain_model_votes": 0
           },
           {
-            "end_utc": "2026-12-07T07:00:00Z",
-            "temperature_c": -1.24,
-            "wind_ms": 3.24,
+            "end_utc": "2026-12-11T01:00:00Z",
+            "temperature_c": -9.78,
+            "wind_ms": 1.52,
             "precipitation_mm_median": 0.0,
             "rain_model_votes": 0
           },
           {
-            "end_utc": "2026-12-07T08:00:00Z",
-            "temperature_c": -0.74,
-            "wind_ms": 3.36,
+            "end_utc": "2026-12-11T02:00:00Z",
+            "temperature_c": -10.12,
+            "wind_ms": 1.56,
             "precipitation_mm_median": 0.0,
             "rain_model_votes": 0
           },
           {
-            "end_utc": "2026-12-07T09:00:00Z",
-            "temperature_c": -0.66,
-            "wind_ms": 3.54,
+            "end_utc": "2026-12-11T03:00:00Z",
+            "temperature_c": -10.54,
+            "wind_ms": 1.67,
             "precipitation_mm_median": 0.0,
             "rain_model_votes": 0
           },
           {
-            "end_utc": "2026-12-07T10:00:00Z",
-            "temperature_c": -0.62,
-            "wind_ms": 3.39,
+            "end_utc": "2026-12-11T04:00:00Z",
+            "temperature_c": -10.88,
+            "wind_ms": 1.8,
             "precipitation_mm_median": 0.0,
             "rain_model_votes": 0
           },
           {
-            "end_utc": "2026-12-07T11:00:00Z",
-            "temperature_c": -0.64,
-            "wind_ms": 3.38,
+            "end_utc": "2026-12-11T05:00:00Z",
+            "temperature_c": -11.1,
+            "wind_ms": 2.01,
             "precipitation_mm_median": 0.0,
             "rain_model_votes": 0
           },
           {
-            "end_utc": "2026-12-07T12:00:00Z",
-            "temperature_c": -0.86,
-            "wind_ms": 3.12,
+            "end_utc": "2026-12-11T06:00:00Z",
+            "temperature_c": -11.24,
+            "wind_ms": 2.31,
             "precipitation_mm_median": 0.0,
             "rain_model_votes": 0
           },
           {
-            "end_utc": "2026-12-07T13:00:00Z",
-            "temperature_c": -1.2,
+            "end_utc": "2026-12-11T07:00:00Z",
+            "temperature_c": -10.92,
+            "wind_ms": 2.62,
+            "precipitation_mm_median": 0.0,
+            "rain_model_votes": 0
+          },
+          {
+            "end_utc": "2026-12-11T08:00:00Z",
+            "temperature_c": -10.42,
+            "wind_ms": 2.84,
+            "precipitation_mm_median": 0.0,
+            "rain_model_votes": 0
+          },
+          {
+            "end_utc": "2026-12-11T09:00:00Z",
+            "temperature_c": -9.88,
+            "wind_ms": 2.86,
+            "precipitation_mm_median": 0.0,
+            "rain_model_votes": 0
+          },
+          {
+            "end_utc": "2026-12-11T10:00:00Z",
+            "temperature_c": -9.42,
+            "wind_ms": 2.81,
+            "precipitation_mm_median": 0.0,
+            "rain_model_votes": 0
+          },
+          {
+            "end_utc": "2026-12-11T11:00:00Z",
+            "temperature_c": -9.1,
             "wind_ms": 2.96,
             "precipitation_mm_median": 0.0,
             "rain_model_votes": 0
           },
           {
-            "end_utc": "2026-12-07T14:00:00Z",
-            "temperature_c": -1.44,
-            "wind_ms": 2.69,
+            "end_utc": "2026-12-11T12:00:00Z",
+            "temperature_c": -9.12,
+            "wind_ms": 3.01,
             "precipitation_mm_median": 0.0,
             "rain_model_votes": 0
           },
           {
-            "end_utc": "2026-12-07T15:00:00Z",
-            "temperature_c": -1.64,
-            "wind_ms": 2.58,
+            "end_utc": "2026-12-11T13:00:00Z",
+            "temperature_c": -9.66,
+            "wind_ms": 2.82,
+            "precipitation_mm_median": 0.0,
+            "rain_model_votes": 0
+          },
+          {
+            "end_utc": "2026-12-11T14:00:00Z",
+            "temperature_c": -9.82,
+            "wind_ms": 2.93,
             "precipitation_mm_median": 0.0,
             "rain_model_votes": 0
           }
@@ -598,9 +602,9 @@
       },
       "verification": {
         "hourly": {
-          "forecast_issued_utc": "2026-12-03T07:13:50.585520Z",
-          "verified_utc": "2026-12-06T15:37:56.153618Z",
-          "archive_id": "chekhov_20261203T071350585520Z_15e2604f.json",
+          "forecast_issued_utc": "2026-12-05T15:35:44.643858Z",
+          "verified_utc": "2026-12-10T14:27:56.248751Z",
+          "archive_id": "chekhov_20261205T153544643858Z_debdf844.json",
           "temperature_station": {
             "id": "UUDD0",
             "name": "Moscow / Lyamtsino",
@@ -613,18 +617,18 @@
             "interval_minutes": 10
           },
           "hours_compared": 24,
-          "temperature_mae_c": 0.5175,
-          "wind_mae_ms": 1.14092,
-          "rain_mae_mm_per_hour": 0.17708,
+          "temperature_mae_c": 2.39167,
+          "wind_mae_ms": 1.484,
+          "rain_mae_mm_per_hour": 0.0,
           "local_city_truth": false
         },
         "rain_12h": {
-          "period_start_utc": "2026-12-06T18:00:00Z",
-          "period_end_utc": "2026-12-07T06:00:00Z",
-          "forecast_issued_utc": "2026-12-06T15:38:04.788529Z",
-          "verified_utc": "2026-12-07T20:58:06.450764Z",
-          "forecast_archive_id": "chekhov_20261206T153804788529Z_1c3d4f2a.json",
-          "observation_archive_id": "20261207T060000Z_f9ede4d8b8fc.json",
+          "period_start_utc": "2026-12-09T06:00:00Z",
+          "period_end_utc": "2026-12-09T18:00:00Z",
+          "forecast_issued_utc": "2026-12-08T18:21:01.903834Z",
+          "verified_utc": "2026-12-09T22:43:01.444886Z",
+          "forecast_archive_id": "chekhov_20261208T182101903834Z_1804b74a.json",
+          "observation_archive_id": "20261209T180000Z_43387116366a.json",
           "station": {
             "id": "27618",
             "name": "Серпухов, М-II (SYNOP)",
@@ -634,18 +638,26 @@
             "provider": "RP5 (Raspisaniye Pogodi Ltd.), station SYNOP reports"
           },
           "observed_mm": 2.0,
-          "predicted_mm_equal_mean": 1.5,
+          "predicted_mm_equal_mean": 1.56,
           "hours_compared": 12,
           "local_city_truth": false
         }
       },
       "history": {
-        "temperature_independent_hours": 1095,
-        "temperature_independent_days": 48,
-        "rain_12h_periods": 52,
-        "rain_12h_wet_periods": 17,
-        "rain_12h_mae_mm": 0.294,
+        "temperature_independent_hours": 1167,
+        "temperature_independent_days": 51,
+        "rain_12h_periods": 53,
+        "rain_12h_wet_periods": 18,
+        "rain_12h_mae_mm": 0.297,
         "recent_rain_12h": [
+          {
+            "period_start_utc": "2026-12-09T06:00:00Z",
+            "period_end_utc": "2026-12-09T18:00:00Z",
+            "forecast_issued_utc": "2026-12-08T18:21:01.903834Z",
+            "station_id": "27618",
+            "observed_mm": 2.0,
+            "predicted_mm": 1.56
+          },
           {
             "period_start_utc": "2026-12-06T18:00:00Z",
             "period_end_utc": "2026-12-07T06:00:00Z",
@@ -693,14 +705,6 @@
             "station_id": "27618",
             "observed_mm": 2.0,
             "predicted_mm": 0.64
-          },
-          {
-            "period_start_utc": "2026-12-01T06:00:00Z",
-            "period_end_utc": "2026-12-01T18:00:00Z",
-            "forecast_issued_utc": "2026-11-30T19:08:44.710834Z",
-            "station_id": "27618",
-            "observed_mm": 0.0,
-            "predicted_mm": 0.0
           }
         ]
       },
@@ -713,22 +717,22 @@
         "training_end_utc_exclusive": "2026-11-08T00:00:00Z",
         "train_hours": 479,
         "train_days": 21,
-        "holdout_hours": 616,
-        "holdout_days": 27,
+        "holdout_hours": 688,
+        "holdout_days": 30,
         "experimental": true,
         "local_city_truth": false,
         "enabled": true,
         "delta_c": 0.38,
-        "holdout_raw_mae_c": 1.048,
-        "holdout_adjusted_mae_c": 0.874,
-        "holdout_relative_gain": 0.1662,
+        "holdout_raw_mae_c": 1.12,
+        "holdout_adjusted_mae_c": 0.933,
+        "holdout_relative_gain": 0.1669,
         "status": "experimental_station_adjustment"
       },
       "rain_trial": {
         "periods": {
           "method_id": "station_12h_mean_median_scale_v1",
           "station_id": "27618",
-          "forecast_issued_utc": "2026-12-06T15:38:04.788529Z",
+          "forecast_issued_utc": "2026-12-10T14:28:02.814428Z",
           "training_cutoff_utc": "2026-11-08T00:00:00Z",
           "train_periods": 20,
           "train_wet_periods": 4,
@@ -761,13 +765,13 @@
           "enabled": false,
           "windows": [
             {
-              "raw_mm": 1.5,
-              "model_min_mm": 1.1,
-              "model_max_mm": 1.9,
-              "wet_model_count": 5,
-              "period_start_utc": "2026-12-06T18:00:00Z",
-              "period_end_utc": "2026-12-07T06:00:00Z",
-              "candidate_mm": 1.189492
+              "raw_mm": 0.0,
+              "model_min_mm": 0.0,
+              "model_max_mm": 0.0,
+              "wet_model_count": 0,
+              "period_start_utc": "2026-12-10T18:00:00Z",
+              "period_end_utc": "2026-12-11T06:00:00Z",
+              "candidate_mm": 0.0
             }
           ]
         },
@@ -780,19 +784,19 @@
           "training_wet_hours": 14,
           "forecast": null,
           "comparison": {
-            "hours": 566,
-            "days": 26,
+            "hours": 589,
+            "days": 27,
             "wet_hours": 76,
             "wet_days": 15,
             "baseline": {
-              "mae_mm": 0.09117,
+              "mae_mm": 0.08761,
               "wet_mae_mm": 0.47079,
               "hits": 58,
               "misses": 18,
               "false_alarms": 34
             },
             "candidate": {
-              "mae_mm": 0.09383,
+              "mae_mm": 0.09017,
               "wet_mae_mm": 0.46808,
               "hits": 54,
               "misses": 22,
@@ -807,7 +811,7 @@
             }
           },
           "short_warning": {
-            "hours": 292,
+            "hours": 303,
             "wet": 32,
             "normal": {
               "misses": 5,
@@ -825,9 +829,9 @@
         "id": "27614",
         "distance_km": 29.79,
         "other_station_id": "27618",
-        "periods": 82,
-        "agreements": 74,
-        "last_end_utc": "2026-12-07T18:00:00Z"
+        "periods": 86,
+        "agreements": 78,
+        "last_end_utc": "2026-12-09T18:00:00Z"
       }
     }
   }
