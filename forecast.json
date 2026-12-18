@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-17T23:00:13.314587Z",
+  "generated_utc": "2026-12-18T01:34:36.888033Z",
   "time_zone": "Europe/Moscow",
   "probability_calibrated": false,
   "missing_utc_run_dates": [
@@ -419,7 +419,7 @@
         "other_station_id": "27613",
         "periods": 94,
         "agreements": 75,
-        "last_end_utc": "2026-12-17T06:00:00Z"
+        "last_end_utc": "2026-12-17T18:00:00Z"
       }
     },
     "chekhov": {
@@ -832,7 +832,7 @@
         "other_station_id": "27618",
         "periods": 97,
         "agreements": 89,
-        "last_end_utc": "2026-12-17T06:00:00Z"
+        "last_end_utc": "2026-12-17T18:00:00Z"
       }
     }
   }
