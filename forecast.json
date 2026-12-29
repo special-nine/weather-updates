@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-29T07:29:52.121011Z",
+  "generated_utc": "2026-12-29T07:59:43.876226Z",
   "time_zone": "Europe/Moscow",
   "probability_calibrated": false,
   "missing_utc_run_dates": [
@@ -12,8 +12,8 @@
     "podolsk": {
       "name": "Подольск",
       "forecast": {
-        "issued_utc": "2026-12-29T07:28:47.942229Z",
-        "archive_id": "podolsk_20261229T072847942229Z_ac999db9.json",
+        "issued_utc": "2026-12-29T07:59:11.540918Z",
+        "archive_id": "podolsk_20261229T075911540918Z_f501ce61.json",
         "source": "Open-Meteo model forecasts, archived by Weather Ensemble",
         "model_count": 5,
         "rain_probability_calibrated": false,
@@ -320,7 +320,7 @@
         "periods": {
           "method_id": "station_12h_mean_median_scale_v1",
           "station_id": "27613",
-          "forecast_issued_utc": "2026-12-29T07:28:47.942229Z",
+          "forecast_issued_utc": "2026-12-29T07:59:11.540918Z",
           "training_cutoff_utc": "2026-11-08T00:00:00Z",
           "train_periods": 20,
           "train_wet_periods": 5,
@@ -425,8 +425,8 @@
     "chekhov": {
       "name": "Чехов",
       "forecast": {
-        "issued_utc": "2026-12-29T07:28:50.837260Z",
-        "archive_id": "chekhov_20261229T072850837260Z_96f0cb26.json",
+        "issued_utc": "2026-12-29T07:59:13.535998Z",
+        "archive_id": "chekhov_20261229T075913535998Z_0d07f6f6.json",
         "source": "Open-Meteo model forecasts, archived by Weather Ensemble",
         "model_count": 5,
         "rain_probability_calibrated": false,
@@ -733,7 +733,7 @@
         "periods": {
           "method_id": "station_12h_mean_median_scale_v1",
           "station_id": "27618",
-          "forecast_issued_utc": "2026-12-29T07:28:50.837260Z",
+          "forecast_issued_utc": "2026-12-29T07:59:13.535998Z",
           "training_cutoff_utc": "2026-11-08T00:00:00Z",
           "train_periods": 20,
           "train_wet_periods": 4,
