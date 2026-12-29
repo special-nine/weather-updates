@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-29T15:00:01.243136Z",
+  "generated_utc": "2026-12-29T15:56:22.437231Z",
   "time_zone": "Europe/Moscow",
   "probability_calibrated": false,
   "missing_utc_run_dates": [
@@ -211,12 +211,12 @@
           "local_city_truth": false
         },
         "rain_12h": {
-          "period_start_utc": "2026-12-27T18:00:00Z",
-          "period_end_utc": "2026-12-28T06:00:00Z",
-          "forecast_issued_utc": "2026-12-27T07:28:57.095760Z",
-          "verified_utc": "2026-12-29T02:34:49.153418Z",
-          "forecast_archive_id": "podolsk_20261227T072857095760Z_9c293fa8.json",
-          "observation_archive_id": "20261228T060000Z_b51fdc258a7f.json",
+          "period_start_utc": "2026-12-28T18:00:00Z",
+          "period_end_utc": "2026-12-29T06:00:00Z",
+          "forecast_issued_utc": "2026-12-28T09:39:19.125900Z",
+          "verified_utc": "2026-12-29T15:55:33.248311Z",
+          "forecast_archive_id": "podolsk_20261228T093919125900Z_bc11539d.json",
+          "observation_archive_id": "20261229T060000Z_c7c4e2477f5d.json",
           "station": {
             "id": "27613",
             "name": "Домодедово, аэропорт (SYNOP)",
@@ -225,8 +225,8 @@
             "distance_km": 22.42,
             "provider": "RP5 (Raspisaniye Pogodi Ltd.), station SYNOP reports"
           },
-          "observed_mm": 0.4,
-          "predicted_mm_equal_mean": 0.12,
+          "observed_mm": 0.7,
+          "predicted_mm_equal_mean": 1.66,
           "hours_compared": 12,
           "local_city_truth": false
         }
@@ -234,10 +234,18 @@
       "history": {
         "temperature_independent_hours": 1591,
         "temperature_independent_days": 71,
-        "rain_12h_periods": 69,
-        "rain_12h_wet_periods": 39,
-        "rain_12h_mae_mm": 0.403,
+        "rain_12h_periods": 70,
+        "rain_12h_wet_periods": 40,
+        "rain_12h_mae_mm": 0.411,
         "recent_rain_12h": [
+          {
+            "period_start_utc": "2026-12-28T18:00:00Z",
+            "period_end_utc": "2026-12-29T06:00:00Z",
+            "forecast_issued_utc": "2026-12-28T09:39:19.125900Z",
+            "station_id": "27613",
+            "observed_mm": 0.7,
+            "predicted_mm": 1.66
+          },
           {
             "period_start_utc": "2026-12-27T18:00:00Z",
             "period_end_utc": "2026-12-28T06:00:00Z",
@@ -285,14 +293,6 @@
             "station_id": "27613",
             "observed_mm": 0.3,
             "predicted_mm": 0.3
-          },
-          {
-            "period_start_utc": "2026-12-20T18:00:00Z",
-            "period_end_utc": "2026-12-21T06:00:00Z",
-            "forecast_issued_utc": "2026-12-20T10:50:46.731013Z",
-            "station_id": "27613",
-            "observed_mm": 0.1,
-            "predicted_mm": 0.0
           }
         ]
       },
@@ -338,14 +338,14 @@
             "candidate_false_alarms": 0
           },
           "prospective": {
-            "periods": 31,
-            "wet_periods": 21,
-            "raw_mae_mm": 0.365,
-            "raw_bias_mm": -0.227,
+            "periods": 32,
+            "wet_periods": 22,
+            "raw_mae_mm": 0.384,
+            "raw_bias_mm": -0.19,
             "raw_misses": 8,
             "raw_false_alarms": 1,
-            "candidate_mae_mm": 0.375,
-            "candidate_bias_mm": -0.259,
+            "candidate_mae_mm": 0.393,
+            "candidate_bias_mm": -0.221,
             "candidate_misses": 8,
             "candidate_false_alarms": 1
           },
@@ -419,7 +419,7 @@
         "other_station_id": "27613",
         "periods": 110,
         "agreements": 86,
-        "last_end_utc": "2026-12-28T18:00:00Z"
+        "last_end_utc": "2026-12-29T06:00:00Z"
       }
     },
     "chekhov": {
@@ -830,9 +830,9 @@
         "id": "27614",
         "distance_km": 29.79,
         "other_station_id": "27618",
-        "periods": 115,
-        "agreements": 106,
-        "last_end_utc": "2026-12-28T18:00:00Z"
+        "periods": 116,
+        "agreements": 107,
+        "last_end_utc": "2026-12-29T06:00:00Z"
       }
     }
   }
