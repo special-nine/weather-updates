@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-30T15:30:27.740598Z",
+  "generated_utc": "2026-12-30T17:48:59.428594Z",
   "time_zone": "Europe/Moscow",
   "probability_calibrated": false,
   "missing_utc_run_dates": [
@@ -417,8 +417,8 @@
         "id": "27614",
         "distance_km": 22.85,
         "other_station_id": "27613",
-        "periods": 111,
-        "agreements": 87,
+        "periods": 112,
+        "agreements": 88,
         "last_end_utc": "2026-12-30T06:00:00Z"
       }
     },
@@ -830,7 +830,7 @@
         "id": "27614",
         "distance_km": 29.79,
         "other_station_id": "27618",
-        "periods": 117,
+        "periods": 118,
         "agreements": 108,
         "last_end_utc": "2026-12-30T06:00:00Z"
       }
