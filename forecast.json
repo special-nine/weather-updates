@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_utc": "2027-01-02T13:40:42.280157Z",
+  "generated_utc": "2027-01-02T14:46:41.200130Z",
   "time_zone": "Europe/Moscow",
   "probability_calibrated": false,
   "missing_utc_run_dates": [
@@ -419,7 +419,7 @@
         "other_station_id": "27613",
         "periods": 117,
         "agreements": 90,
-        "last_end_utc": "2027-01-01T18:00:00Z"
+        "last_end_utc": "2027-01-02T06:00:00Z"
       }
     },
     "chekhov": {
@@ -624,12 +624,12 @@
           "local_city_truth": false
         },
         "rain_12h": {
-          "period_start_utc": "2026-12-31T18:00:00Z",
-          "period_end_utc": "2027-01-01T06:00:00Z",
-          "forecast_issued_utc": "2026-12-31T14:29:15.922683Z",
-          "verified_utc": "2027-01-01T14:56:51.110970Z",
-          "forecast_archive_id": "chekhov_20261231T142915922683Z_62188eb6.json",
-          "observation_archive_id": "20270101T060000Z_36e7a64de19c.json",
+          "period_start_utc": "2027-01-01T18:00:00Z",
+          "period_end_utc": "2027-01-02T06:00:00Z",
+          "forecast_issued_utc": "2027-01-01T14:56:09.519790Z",
+          "verified_utc": "2027-01-02T13:41:06.439877Z",
+          "forecast_archive_id": "chekhov_20270101T145609519790Z_38109558.json",
+          "observation_archive_id": "20270102T060000Z_943998a66421.json",
           "station": {
             "id": "27618",
             "name": "Серпухов, М-II (SYNOP)",
@@ -638,8 +638,8 @@
             "distance_km": 25.24,
             "provider": "RP5 (Raspisaniye Pogodi Ltd.), station SYNOP reports"
           },
-          "observed_mm": 0.0,
-          "predicted_mm_equal_mean": 0.12,
+          "observed_mm": 2.0,
+          "predicted_mm_equal_mean": 3.26,
           "hours_compared": 12,
           "local_city_truth": false
         }
@@ -647,10 +647,18 @@
       "history": {
         "temperature_independent_hours": 1689,
         "temperature_independent_days": 75,
-        "rain_12h_periods": 79,
-        "rain_12h_wet_periods": 28,
-        "rain_12h_mae_mm": 0.258,
+        "rain_12h_periods": 80,
+        "rain_12h_wet_periods": 29,
+        "rain_12h_mae_mm": 0.271,
         "recent_rain_12h": [
+          {
+            "period_start_utc": "2027-01-01T18:00:00Z",
+            "period_end_utc": "2027-01-02T06:00:00Z",
+            "forecast_issued_utc": "2027-01-01T14:56:09.519790Z",
+            "station_id": "27618",
+            "observed_mm": 2.0,
+            "predicted_mm": 3.26
+          },
           {
             "period_start_utc": "2026-12-31T18:00:00Z",
             "period_end_utc": "2027-01-01T06:00:00Z",
@@ -695,14 +703,6 @@
             "period_start_utc": "2026-12-26T18:00:00Z",
             "period_end_utc": "2026-12-27T06:00:00Z",
             "forecast_issued_utc": "2026-12-26T12:59:48.542803Z",
-            "station_id": "27618",
-            "observed_mm": 0.0,
-            "predicted_mm": 0.0
-          },
-          {
-            "period_start_utc": "2026-12-25T18:00:00Z",
-            "period_end_utc": "2026-12-26T06:00:00Z",
-            "forecast_issued_utc": "2026-12-25T13:44:00.964008Z",
             "station_id": "27618",
             "observed_mm": 0.0,
             "predicted_mm": 0.0
@@ -751,14 +751,14 @@
             "candidate_false_alarms": 0
           },
           "prospective": {
-            "periods": 38,
-            "wet_periods": 14,
-            "raw_mae_mm": 0.221,
-            "raw_bias_mm": 0.036,
+            "periods": 39,
+            "wet_periods": 15,
+            "raw_mae_mm": 0.248,
+            "raw_bias_mm": 0.067,
             "raw_misses": 1,
             "raw_false_alarms": 6,
-            "candidate_mae_mm": 0.24,
-            "candidate_bias_mm": -0.099,
+            "candidate_mae_mm": 0.254,
+            "candidate_bias_mm": -0.077,
             "candidate_misses": 1,
             "candidate_false_alarms": 4
           },
@@ -832,7 +832,7 @@
         "other_station_id": "27618",
         "periods": 123,
         "agreements": 112,
-        "last_end_utc": "2027-01-01T18:00:00Z"
+        "last_end_utc": "2027-01-02T06:00:00Z"
       }
     }
   }
